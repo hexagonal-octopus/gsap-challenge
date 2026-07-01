@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=PT+Sans+Narrow:wght@700&family=Raleway:wght@400&display=swap");
+* {
+  position: relative;
+}
+body {
+  color: white;
+  font-family: sans-serif;
+  background: #333;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 50px;
+}
+
+h1,h2,h3,h4,h5,h6 {
+  font-family: 'PT Sans Narrow', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+p {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 400;
+  margin: 0;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+#demo{
+    margin-bottom:32px;
+}
+
+.dot {
+  width: 20px;
+  height: 20px;
+  background-color: #999;
+  border-radius: 50%;
+  margin-right: 10px;
+  transition: background-color 0.1s ease;
+}
+
+.text {
+  color: #777;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin: 4px;
+  font-size: 40px;
+  white-space: nowrap;
+}
